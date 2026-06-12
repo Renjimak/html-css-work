@@ -1,0 +1,60 @@
+*{
+    padding: 0;
+    margin: 0;
+    /*
+    margin:5px;(top,right,buttom,left)
+    margin:5px 25px;(top,bottom=5px right,left=25px)
+    margin:5px 25px 15px;top=5px,left,right=25px,bottom=15px
+    margin:5px 25px 15px 10px;top=5px,right=25px,bottom=15px,left=10px
+*/
+}
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.container{
+    width: 80%;
+    background-color: antiquewhite;
+    margin: auto;
+    padding: 15px;
+    border-radius: 12px;
+    
+
+}
+
+.container h2{
+    margin-top: 24px;
+    margin-left: 12px;
+    margin-bottom: 12px;
+}
+.card{
+    width: 200px;
+    height: 250px;
+    background-color: blue;
+    padding: 1%;
+    
+}
+.card img{
+    height: 235px;
+    width: 190px;
+    object-fit: cover;
+    object-position: center;
+    border-radius:12px ;
+
+}
+.container-one{
+    display: flex;
+    gap: 10px;
+}
+.card:hover{
+    box-shadow:blue(0,0,0,0,12)0px 1px 3px,blue(0,0,0,24)0px 1px 2px;
+}
+.circle{
+    height: 250;
+    width: 550;
+    border-width: 1px;
+    border-style: dotted;
+    border-color: brown;
+    border-top-left-radius: 250px;
+    border-bottom-left-radius: 250px;
+}
